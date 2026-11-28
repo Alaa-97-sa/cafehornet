@@ -29,7 +29,7 @@ main {
   margin: 0 auto;
   max-width: 80rem;
   background-color: #fbf7f2;
-  padding: 32px;
+  padding: 0 32px;
 }
 
 h1,
@@ -63,7 +63,7 @@ nav a {
   border-radius: 12px;
 }
 
-.button {
+button {
   margin: 0 auto;
   padding: 24px 24px;
   text-decoration: none;
