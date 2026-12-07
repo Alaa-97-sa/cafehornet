@@ -8,14 +8,17 @@
   </head>
   <body>
     <header>
-      <h1>Kafé Hörnet</h1>
-      <nav>
-        <p>
-          <a href="index.html">Start</a>
-          <a href="menu.html">Meny</a>
-          <a href="booking.html">Boka bord</a>
-        </p>
-      </nav>
+      <div class="header-container">
+        <h1>Kafé Hörnet</h1>
+        <button class="menu-button" aria-expanded="false">Meny ☰</button>
+        <nav>
+          <p>
+            <a href="index.html">Start</a>
+            <a href="menu.html">Meny</a>
+            <a href="booking.html">Boka bord</a>
+          </p>
+        </nav>
+      </div>
     </header>
     <main>
       <section class="intro">
@@ -37,26 +40,30 @@
 
       <section>
         <h3 class="favorites">Veckans favoriter</h3>
-        <article class="card">
-          <img src="images/cinnamon-bun.svg" alt="Bild på en kanelbulle" />
-          <h4>Kanelbulle</h4>
-          <p>En klassisk färsk kanelbulle med glasyr.</p>
-          <p class="price-tag">Pris: 45 kr</p>
-        </article>
+        <div class="card-container">
 
-        <article class="card">
-          <img src="images/latte.svg" alt="Bild på en latte" />
-          <h4>Latte</h4>
-          <p>En krämig latte med skummad mjölk, välj mellan varm och kall.</p>
-          <p class="price-tag">Pris: 50 kr</p>
-        </article>
+          </article>
+          <article class="card">
+            <img src="images/cinnamon-bun.svg" alt="Bild på en kanelbulle" />
+            <h4>Kanelbulle</h4>
+            <p>En klassisk färsk kanelbulle med glasyr.</p>
+            <p class="price-tag">Pris: 45 kr</p>
+          </article>
 
-        <article class="card">
-          <img src="images/soup.svg" alt="Bild på en smörgås" />
-          <h4>Soppa</h4>
-          <p>En fräsch smörgås med ost, kalkon och grönsaker.</p>
-          <p class="price-tag">Pris: 65 kr</p>
-        </article>
+          <article class="card">
+            <img src="images/latte.svg" alt="Bild på en latte" />
+            <h4>Latte</h4>
+            <p>En krämig latte med skummad mjölk, välj mellan varm och kall.</p>
+            <p class="price-tag">Pris: 50 kr</p>
+          </article>
+
+          <article class="card">
+            <img src="images/soup.svg" alt="Bild på en smörgås" />
+            <h4>Soppa</h4>
+            <p>En fräsch smörgås med ost, kalkon och grönsaker.</p>
+            <p class="price-tag">Pris: 65 kr</p>
+          </article>
+        </div>
       </section>
 
       <section class="info">
@@ -85,5 +92,6 @@
         <p>Telefon: 012-345 6789</p>
       </div>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
