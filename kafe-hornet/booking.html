@@ -1,1 +1,115 @@
-<link rel="stylesheet" href="style.css" />
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kafé Hörnet</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section>
+      <header>
+        <h1>Café Hörnet</h1>
+        <nav>
+          <p>
+            <a href="index.html">Start</a>
+            <a href="menu.html">Meny</a>
+            <a href="booking.html">Boka bord</a>
+          </p>
+        </nav>
+      </header>
+    </section>
+    <main>
+      <section class="booking-page">
+        <h2>Boka bord</h2>
+        <p>Vi bekräftar bokningar via e-post.</p>
+
+        <form id="booking-form" novalidate>
+          <p>
+            <label for="name">Namn:</label>
+            <input type="text" id="name" name="name" required />
+          </p>
+          <p class="error-message hidden" id="name-error">
+            Vänligen ange ditt namn.
+          </p>
+
+          <p>
+            <label for="email">E-post:</label>
+            <input type="email" id="email" name="email" required />
+          </p>
+          <p class="error-message hidden" id="email-error">
+            Vänligen ange en giltig e-postadress, måste innehålla @.
+          </p>
+
+          <p>
+            <label for="date">Datum:</label>
+            <input type="date" id="date" name="date" required />
+          </p>
+          <p class="error-message hidden" id="date-error">
+            Vänligen ange ett giltigt datum.
+          </p>
+
+          <p>
+            <label for="time">Tid:</label>
+            <select id="time" name="time">
+              <option value="09:00">09:00</option>
+              <option value="10:00">10:00</option>
+              <option value="11:00">11:00</option>
+              <option value="12:00">12:00</option>
+              <option value="13:00">13:00</option>
+              <option value="14:00">14:00</option>
+              <option value="15:00">15:00</option>
+              <option value="16:00">16:00</option>
+            </select>
+          </p>
+          <p class="error-message hidden" id="time-error">
+            Vänligen välj en tid.
+          </p>
+
+          <p>
+            <label for="guests">Antal personer:</label>
+            <input
+              type="number"
+              id="guests"
+              name="guests"
+              min="1"
+              max="8"
+              required
+            />
+          </p>
+          <p class="error-message hidden" id="guests-error">
+            Vänligen ange ett antal mellan 1 och 8.
+          </p>
+
+          <p>
+            <label for="message">Meddelande:</label>
+            <textarea id="message" name="message"></textarea>
+          </p>
+
+          <button class="button" type="submit">Skicka bokning</button>
+        </form>
+        <p class="confirmation hidden" id="confirmation"></p>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-info">
+        <h3>Hitta hit</h3>
+        <p>Adress: Storgatan 1, 123 45 Stockholm</p>
+        <p>© Kafé Hörnet 2026</p>
+      </div>
+
+      <div class="footer-info">
+        <h3>Öppettider</h3>
+        <p>Måndag-Fredag 08:00-18:00</p>
+        <p>Lördag-Söndag 10:00-16:00</p>
+      </div>
+
+      <div class="footer-info">
+        <h3>Kontakt</h3>
+        <p>E-post: info@kafehornet.se</p>
+        <p>Telefon: 012-345 6789</p>
+      </div>
+    </footer>
+  </body>
+  <script src="script.js"></script>
+</html>

@@ -15,6 +15,17 @@ Brytpunkt mobil: under 700 px
   box-sizing: border-box;
 }
 
+header {
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+  max-width: 1100px;
+  padding: 5px;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  border-bottom: 1px solid #e6dccf;
+}
+
 body {
   background-color: #fbf7f2;
   color: #2b2118;
@@ -22,30 +33,71 @@ body {
   line-height: 1.6;
   max-width: 1100px;
   margin: 0 auto;
-  padding: 24px 24px;
 }
 
 main {
   margin: 0 auto;
-  max-width: 80rem;
+  max-width: 1100px;
   background-color: #fbf7f2;
   padding: 0 32px;
 }
 
+footer {
+  background-color: #eee8dd;
+  color: #2b2118;
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  max-width: 1100px;
+  margin-top: 80px;
+  padding: 24px 24px;
+  border: 1px;
+  flex-direction: column;
+  display: block;
+  align-items: center;
+}
+
+.booking-page {
+  background-color: #fbf7f2;
+  color: #2b2118;
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 24px;
+  flex-direction: column;
+}
+
+label {
+  border: #e6dccf;
+  border-radius: 12px;
+  max-width: 1100px;
+  margin: 0 auto;
+  flex-direction: column;
+  display: block;
+  font-weight: 700;
+}
+
 h1,
-h2 {
+h2,
+h3,
+h4 {
   font-family: Georgia, serif;
+  line-height: 1.6;
 }
 
 h1 {
   font-size: 2.5rem;
 }
 
+h2 {
+  font-size: 1.9rem;
+}
+
 a {
   color: #b5502b;
 }
 
-a:hoover {
+a:hover {
   color: #8f3e20;
   text-decoration: underline;
 }
@@ -53,21 +105,144 @@ a:hoover {
 nav a {
   font-weight: bold;
   text-decoration: none;
+  display: inline-block;
+  padding: 8px 12px;
+  border: #8f3e20;
+  border: 1px;
+}
+
+.intro {
+  display: inline-block;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+}
+
+.container {
+  max-width: 400px;
+  margin-top: 150px;
+}
+
+.welcome {
+  max-width: 400px;
+  margin-right: 200px;
+}
+
+.favorites {
+  margin: 40px 24px;
+  font-size: 1.9rem;
+}
+
+.footer-info {
+  padding: 12px 24px;
+  justify-content: space-between;
+  display: inline-block;
+  flex-direction: column;
+  border: 1px;
+  border-radius: 12px;
+  border-top: #2b2118;
+  line-height: 1.6;
 }
 
 .card {
-  background-color: white;
+  background-color: #ffffff;
+  border: 1px solid #e6dccf;
+  padding: 18px;
+  margin: 24px 24px;
+  border-radius: 12px;
+  flex-direction: column;
+  max-width: 275px;
+  display: inline-block;
+  align-items: center;
+}
+
+.info {
+  background-color: #eee8dd;
   border: #e6dccf;
-  padding: 24px;
-  border: 0px;
+  padding: 40px;
+  margin: 60px auto;
+  border: 1px;
+  border-radius: 12px;
+  flex-direction: column;
+  align-items: center;
+  max-width: 800px;
+}
+
+.button {
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  background-color: #b5502b;
+  color: #ffffff;
+  font-weight: bold;
+  margin: 24px auto;
+  display: inline-block;
+
+  a:hover {
+    color: #ffc596;
+    text-decoration: underline;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
   border-radius: 12px;
 }
 
-button {
-  margin: 0 auto;
-  padding: 24px 24px;
-  text-decoration: none;
-  border: #e6dccf;
-  border-radius: 12px;
-  background-color: #b5502b;
+.item {
+  padding: 0;
+  justify-content: space-between;
+  display: block;
+  align-items: center;
+  flex-direction: column;
+  border-bottom: 1px solid #e6dccf;
+}
+
+.item-header {
+  justify-content: space-between;
+  display: flex;
+}
+
+.description {
+  color: darkslategray;
+}
+
+.coffee {
+  margin-top: 60px;
+}
+
+.pastry {
+  margin-top: 60px;
+}
+
+.lunch {
+  margin-top: 60px;
+}
+
+.price-tag {
+  color: #b5502b;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+.error-message {
+  margin-top: 0;
+  color: #c0392b;
+  font-weight: bold;
+}
+
+@media (min-width: 700px) {
+  header,
+  .item,
+  .card,
+  .intro {
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+  }
 }
