@@ -16,48 +16,50 @@ const emailError = document.querySelector("#email-error");
 const guestError = document.querySelector("#guests-error");
 const confirmation = document.querySelector("#confirmation");
 
-form.addEventListener("submit", function (event) {
-  event.preventDefault();
-  let allOk = true;
+if (form) {
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    let allOk = true;
 
-  //Name
-  if (nameInput.value.trim() === "") {
-    nameError.classList.remove("hidden");
-    allOk = false;
-  } else {
-    nameError.classList.add("hidden");
-  }
+    //Name
+    if (nameInput.value.trim() === "") {
+      nameError.classList.remove("hidden");
+      allOk = false;
+    } else {
+      nameError.classList.add("hidden");
+    }
 
-  //Email
-  if (emailInput.value.includes("@")) {
-    emailError.classList.add("hidden");
-  } else {
-    emailError.classList.remove("hidden");
-    allOk = false;
-  }
+    //Email
+    if (emailInput.value.includes("@")) {
+      emailError.classList.add("hidden");
+    } else {
+      emailError.classList.remove("hidden");
+      allOk = false;
+    }
 
-  //Guests
-  const guests = Number(guestInput.value);
-  if (guests >= 1 && guests <= 8) {
-    guestError.classList.add("hidden");
-  } else {
-    guestError.classList.remove("hidden");
-    allOk = false;
-  }
+    //Guests
+    const guests = Number(guestInput.value);
+    if (guests >= 1 && guests <= 8) {
+      guestError.classList.add("hidden");
+    } else {
+      guestError.classList.remove("hidden");
+      allOk = false;
+    }
 
-  //Confirmation
-  if (allOk) {
-    confirmation.textContent =
-      "Tack " +
-      nameInput.value.trim() +
-      "! Vi hör av oss till " +
-      emailInput.value +
-      " inom kort med bekräftelsen till din bokning.";
-    confirmation.classList.remove("hidden");
-  } else {
-    confirmation.classList.add("hidden");
-  }
-});
+    //Confirmation
+    if (allOk) {
+      confirmation.textContent =
+        "Tack " +
+        nameInput.value.trim() +
+        "! Vi hör av oss till " +
+        emailInput.value +
+        " inom kort med bekräftelsen till din bokning.";
+      confirmation.classList.remove("hidden");
+    } else {
+      confirmation.classList.add("hidden");
+    }
+  });
+}
 
 //Menyknapp
 
