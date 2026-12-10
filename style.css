@@ -88,9 +88,13 @@ footer {
 .booking-card {
   background-color: #f1e8dc;
   color: #2b2118;
-  padding: 20px 40px;
+  padding: 12px 24px;
   border-radius: 12px;
   display: block;
+}
+
+.booking-card h3 {
+  margin: 0 24px;
 }
 
 #name,
@@ -315,11 +319,11 @@ nav {
 }
 
 #confirmation {
-  color: #2b2118;
-  background-color: rgb(185, 249, 185);
+  color: #374a30;
+  background-color: #e6ede3;
   font-weight: bold;
   padding: 24px 24px;
-  border: 1px solid #e6dccf;
+  border: 1px solid #93a38b;
   border-radius: 12px;
   text-align: center;
 }
